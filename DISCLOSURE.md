@@ -1,7 +1,7 @@
 # Disclosure policy
 
-This repository is public. The protocol it audits is not yet fully deployed, and one testnet fleet
-is live with real contracts. That combination decides everything below.
+This repository is public. The protocol it audits is live on Monad mainnet, and its contracts are
+upgraded release by release. That combination decides everything below.
 
 ## The rule
 
@@ -11,6 +11,11 @@ when it is understood, not when it is fixed on a branch, not when it is merged. 
 Until then it is held. There is no embargo clock and no partial hint: a held finding does not appear
 here in redacted form, because a redacted finding still names its surface, and naming the surface is
 most of the work.
+
+One case has no deployed code to wait for: a defect that was introduced while a release was being
+developed, was fixed before that release was built, and never existed in a live version. It may be
+published in that release's report before the release is active. If the live version has the same
+defect or a related one, the finding is held.
 
 ## What that means in practice
 
