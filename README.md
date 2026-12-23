@@ -18,7 +18,7 @@ The short version: the method is public, open findings are not.
   why, not only what was taken.
 - `reports/third-party/` — vendor reports, published under the disclosure rule.
 - `reports/internal/` — one internal security review per pool version (v1, v2.0, v2.1, v2.2, and v2.3, which
-  is under review and not active): scope with commits, compiler settings, deployed addresses and library
+  is deployed, under review and not active): scope with commits, compiler settings, deployed addresses and library
   links, then the on-chain findings that can be published. Findings that affect deployed code are
   published after remediation. Internal reviews are not independent third-party audits.
 
